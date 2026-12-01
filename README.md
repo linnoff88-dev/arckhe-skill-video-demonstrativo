@@ -1,8 +1,8 @@
 ï»¿# skill-video-demonstrativo
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -22,7 +22,7 @@ esta **mostra um app real sendo usado**.
 
 ## Estrutura
 ```
-skill-video-demonstrativo/
+arckhe-skill-video-demonstrativo/
 ê¢âÅê¢ââ¬ê¢ââ¬ README.md                      (este arquivo)
 ê¢ââê¢ââ¬ê¢ââ¬ video-demonstrativo/           (a skill instalêÂ¡vel ê¢â¬â AUTO-CONTIDA)
     ê¢âÅê¢ââ¬ê¢ââ¬ SKILL.md
@@ -53,7 +53,7 @@ ferramenta", ou ao dar um link/localhost.
 **A) A partir do repositêÂ³rio (clone):**
 ```bash
 git clone git@github.com:linnoff88-dev/skill-video-demonstrativo.git
-cp -r skill-video-demonstrativo/video-demonstrativo ~/.claude/skills/   # global
+cp -r arckhe-skill-video-demonstrativo/video-demonstrativo ~/.claude/skills/   # global
 # ou cp -r .../video-demonstrativo <repo>/.claude/skills/               # sêÂ³ num projeto
 ```
 
@@ -123,6 +123,6 @@ Prioridade alta primeiro. Cada item êÂ© uma evoluêÂ§êÂ£o concreta
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
