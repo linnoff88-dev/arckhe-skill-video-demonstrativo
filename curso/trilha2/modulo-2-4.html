@@ -2,13 +2,14 @@
 
 <html class="dark" lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Módulo 2.4 — Páginas longas, inputs React &amp; multi-estado | Vídeo Demonstrativo · ARCKHÉ AI</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <style>
@@ -41,11 +42,11 @@
     html:not(.dark) .hover\:text-purple-400:hover { color: #7c3aed; }
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124,58,237,0.08); }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
     html:not(.dark) .text-emerald-300 { color: #059669; }
     html:not(.dark) .bg-emerald-500\/10 { background-color: rgba(5,150,105,0.08); }
@@ -56,7 +57,7 @@
     html:not(.dark) .text-cyan-400 { color: #0891b2; }
     html:not(.dark) .text-cyan-300 { color: #0e7490; }
     html:not(.dark) .text-orange-400 { color: #c2410c; }
-    html:not(.dark) .text-yellow-300 { color: #a16207; }
+    html:not(.dark) .text-yellow-300 { color: #6C67BD; }
     html:not(.dark) .text-amber-400 { color: #b45309; }
     html:not(.dark) .bg-amber-500\/10 { background-color: rgba(180,83,9,0.08); }
     html:not(.dark) .border-amber-500\/30 { border-color: rgba(180,83,9,0.25); }
@@ -71,9 +72,9 @@
       .m24-anim-pulse:nth-child(3) { animation-delay: 1.2s; }
     }
   </style>
-<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha2/modulo-2-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha2/modulo-2-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha2/modulo-2-4.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-skill-video-demonstrativo/arckhe-/curso/trilha2/modulo-2-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-skill-video-demonstrativo/arckhe-/en/curso/trilha2/modulo-2-4.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-skill-video-demonstrativo/arckhe-/es/curso/trilha2/modulo-2-4.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha2/modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">PT</a><a href="../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="../../es/curso/trilha2/modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <!-- NAV -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -134,34 +135,34 @@
 <line x1="0" x2="400" y1="120" y2="120"></line><line x1="133" x2="133" y1="0" y2="240"></line><line x1="266" x2="266" y1="0" y2="240"></line>
 </g>
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="12" font-weight="800" text-anchor="middle" x="200" y="26">fluxo assíncrono multi-estado</text>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="8" letter-spacing="1" text-anchor="middle" x="200" y="42">POLL DE CONCLUSêO ENTRE ETAPAS</text>
+<text fill="#697B93" font-family="Inter,sans-serif" font-size="8" letter-spacing="1" text-anchor="middle" x="200" y="42">POLL DE CONCLUSêO ENTRE ETAPAS</text>
 <!-- estados -->
 <rect fill="#0e1622" height="40" rx="8" stroke="#60a5fa" stroke-width="1.4" width="80" x="22" y="70"></rect>
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="8" font-weight="700" text-anchor="middle" x="62" y="88">analisar</text>
 <text fill="#7db8f7" font-family="Inter,sans-serif" font-size="7" text-anchor="middle" x="62" y="101">→ status</text>
-<rect fill="#0a1a2e" filter="url(#m24-glow)" height="40" rx="8" stroke="#fbbf24" stroke-width="1.4" width="86" x="118" y="70"></rect>
-<text fill="#fbbf24" font-family="Inter,sans-serif" font-size="7.5" font-weight="700" text-anchor="middle" x="161" y="86">waiting_</text>
-<text fill="#fbbf24" font-family="Inter,sans-serif" font-size="7.5" font-weight="700" text-anchor="middle" x="161" y="98">approval</text>
+<rect fill="#0a1a2e" filter="url(#m24-glow)" height="40" rx="8" stroke="#AA85B1" stroke-width="1.4" width="86" x="118" y="70"></rect>
+<text fill="#AA85B1" font-family="Inter,sans-serif" font-size="7.5" font-weight="700" text-anchor="middle" x="161" y="86">waiting_</text>
+<text fill="#AA85B1" font-family="Inter,sans-serif" font-size="7.5" font-weight="700" text-anchor="middle" x="161" y="98">approval</text>
 <rect fill="#0e1622" height="40" rx="8" stroke="#60a5fa" stroke-width="1.4" width="80" x="220" y="70"></rect>
 <text fill="#60a5fa" font-family="Inter,sans-serif" font-size="8" font-weight="700" text-anchor="middle" x="260" y="88">dublar</text>
 <text fill="#7db8f7" font-family="Inter,sans-serif" font-size="7" text-anchor="middle" x="260" y="101">processando</text>
-<rect fill="#0a1a2e" filter="url(#m24-glow)" height="40" rx="8" stroke="#38bdf8" stroke-width="1.4" width="62" x="316" y="70"></rect>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="8" font-weight="700" text-anchor="middle" x="347" y="88">concluído</text>
+<rect fill="#0a1a2e" filter="url(#m24-glow)" height="40" rx="8" stroke="#697B93" stroke-width="1.4" width="62" x="316" y="70"></rect>
+<text fill="#697B93" font-family="Inter,sans-serif" font-size="8" font-weight="700" text-anchor="middle" x="347" y="88">concluído</text>
 <text fill="#7db8f7" font-family="Inter,sans-serif" font-size="7" text-anchor="middle" x="347" y="101">✓</text>
 <!-- setas -->
-<path class="m24-anim-flow" d="M102 90 L116 90" fill="none" stroke="#38bdf8" stroke-dasharray="5,3" stroke-width="2"></path>
-<polygon fill="#38bdf8" points="116,86 124,90 116,94"></polygon>
-<path class="m24-anim-flow" d="M204 90 L218 90" fill="none" stroke="#38bdf8" stroke-dasharray="5,3" stroke-width="2"></path>
-<polygon fill="#38bdf8" points="218,86 226,90 218,94"></polygon>
-<path class="m24-anim-flow" d="M300 90 L314 90" fill="none" stroke="#38bdf8" stroke-dasharray="5,3" stroke-width="2"></path>
-<polygon fill="#38bdf8" points="314,86 322,90 314,94"></polygon>
+<path class="m24-anim-flow" d="M102 90 L116 90" fill="none" stroke="#697B93" stroke-dasharray="5,3" stroke-width="2"></path>
+<polygon fill="#697B93" points="116,86 124,90 116,94"></polygon>
+<path class="m24-anim-flow" d="M204 90 L218 90" fill="none" stroke="#697B93" stroke-dasharray="5,3" stroke-width="2"></path>
+<polygon fill="#697B93" points="218,86 226,90 218,94"></polygon>
+<path class="m24-anim-flow" d="M300 90 L314 90" fill="none" stroke="#697B93" stroke-dasharray="5,3" stroke-width="2"></path>
+<polygon fill="#697B93" points="314,86 322,90 314,94"></polygon>
 <!-- poll abaixo -->
-<rect fill="#0a1422" height="36" rx="8" stroke="#38bdf8" stroke-width="1.2" width="280" x="60" y="140"></rect>
-<text fill="#38bdf8" font-family="Inter,sans-serif" font-size="8" font-weight="700" text-anchor="middle" x="200" y="156">waitFor (roadmap) — esperar CONDIÇêO, nêo tempo fixo</text>
+<rect fill="#0a1422" height="36" rx="8" stroke="#697B93" stroke-width="1.2" width="280" x="60" y="140"></rect>
+<text fill="#697B93" font-family="Inter,sans-serif" font-size="8" font-weight="700" text-anchor="middle" x="200" y="156">waitFor (roadmap) — esperar CONDIÇêO, nêo tempo fixo</text>
 <text fill="#7db8f7" font-family="Inter,sans-serif" font-size="7" text-anchor="middle" x="200" y="170">poll por texto / seletor / mudança de status · sub-passos nomeados</text>
-<circle class="m24-anim-pulse" cx="78" cy="158" fill="#38bdf8" r="3"></circle>
-<circle class="m24-anim-pulse" cx="200" cy="158" fill="#38bdf8" r="3"></circle>
-<circle class="m24-anim-pulse" cx="322" cy="158" fill="#38bdf8" r="3"></circle>
+<circle class="m24-anim-pulse" cx="78" cy="158" fill="#697B93" r="3"></circle>
+<circle class="m24-anim-pulse" cx="200" cy="158" fill="#697B93" r="3"></circle>
+<circle class="m24-anim-pulse" cx="322" cy="158" fill="#697B93" r="3"></circle>
 <text fill="#9ad6ff" font-family="Inter,sans-serif" font-size="8" text-anchor="middle" x="200" y="206">validado no ARCKHÉVOX: 14 passos · 2:08</text>
 </svg>
 </div>
