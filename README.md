@@ -4,7 +4,7 @@
 
 > 🌐 **Curso navegável (GitHub Pages):** https://linnoff88-dev.github.io/arckhe-skill-video-demonstrativo/
 > — landing + 3 trilhas / 10 módulos no formato ARCKHÉ AI, com a Skill em `.zip` pra baixar.
-> Também listado no portal [https://linnoff88-dev.github.io/arckhe-skill-video-demonstrativo](https://linnoff88-dev.github.io/arckhe-skill-video-demonstrativo).
+> Também listado no portal [https://linnoff88-dev.github.io/arckhe-skill-video-demonstrativo/](https://linnoff88-dev.github.io/arckhe-skill-video-demonstrativo/).
 
 Projeto de desenvolvimento da skill **`video-demonstrativo`** — gera vídeos de
 demonstração (walkthrough) de uma aplicação web a partir do link do app: navega o app de
@@ -14,7 +14,7 @@ navegador, cursor animado, destaque/zoom e CTA do ARCKHÉ AI.
 É a irmã da skill `video-explicativo`: aquela **explica um conceito** (motion graphics);
 esta **mostra um app real sendo usado**.
 
-**Versão da Skill:** `v1.1.0` · esquema `v1.yy.xxx` (yy = recurso, xxx = bug) · histórico em [`https://linnoff88-dev.github.io/arckhe-skill-video-demonstrativo/`](https://linnoff88-dev.github.io/arckhe-skill-video-demonstrativo/).
+**Versão da Skill:** `v1.1.0` · esquema `v1.yy.xxx` (yy = recurso, xxx = bug) · histórico em [`https://linnoff88-dev.github.io/arckhe-skill-video-demonstrativo/](https://linnoff88-dev.github.io/arckhe-skill-video-demonstrativo/).
 
 ## Estrutura
 ```
